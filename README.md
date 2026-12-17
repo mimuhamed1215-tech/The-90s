@@ -6,7 +6,8 @@ The bedroom door takes you by tuk-tuk to an old corner shop at night.
 
 ## How to run it
 
-- Online: open the live link in Chrome, Edge, Safari or Firefox. Turn the sound on.
+- Online: open https://mimuhamed1215-tech.github.io/The-90s/ in Chrome, Edge, Safari or Firefox. Turn the sound on.
+- Code: https://github.com/mimuhamed1215-tech/The-90s
 - On your computer: open a terminal in this folder, run `python3 -m http.server 8000`,
   then open http://localhost:8000. (It must run on a server. Opening index.html directly will not work.)
 - Internet is needed, because three.js 0.160 loads from cdn.jsdelivr.net.
